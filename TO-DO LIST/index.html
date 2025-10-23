@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO LIST</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<body>
+   <!--NAVBAR SECTION-->
+   <div class="nav">
+    <div class="task">
+        <h2>TASKFLOW</h2>
+        <div class="icons">
+            <a href="#" id="notification"><i class="fa-solid fa-bell"></i></a>
+            <a href="#" id="user"><i class="fa-solid fa-user"></i></a>
+        </div>
+    </div>
+   </div>
+   
+   <!--FILTER SECTION-->
+   <div class="first">
+    <div class="filters">
+        <h2>Filters</h2>
+         <div class="ike">
+            <a href="#" id="All"><i class="fa-solid fa-list-check"></i><span>All Task</span></a>
+            <a href="#" id="today"><i class="fa-solid fa-calendar-xmark"></i><span>Today</span></a>
+            <a href="#" id="Upcoming"><i class="fa-regular fa-calendar"></i><span>Upcoming</span></a>
+            <a href="#" id="completed"><i class="fa-solid fa-check-double"></i><span>Completed</span></a>
+        </div>
+    </div>
+    
+    <!--CATEGORIES SECTION-->
+    <div class="cat">
+        <h2>Categories</h2>
+        <div class="colors">
+            <i class="fa-solid fa-circle" style="color: #74C0FC;"></i><span>Work</span>
+            <i class="fa-solid fa-circle" style="color: #63E6BE;"></i><span>Personal</span>
+            <i class="fa-solid fa-circle" style="color: #B197FC;"></i><span>Health</span>
+            <i class="fa-solid fa-circle" style="color: #FFD43B;"></i><span>Shopping</span>
+        </div>
+    </div>
+
+    <!--MAIN SECTION-->
+    <div class="add">
+        <input type="text" placeholder="Add new task" id="taskInput"><button id="addTaskbtn"><i class="fa-solid fa-plus"></i>ADD TASK</button>
+        <div class="texts">
+            <span>Due Date </span>
+            <input type="date">
+            <span>Priority</span>
+            <input type="text">
+            <span>Category</span>
+            <input type="text" >
+        </div>
+    </div>
+      <!--MY TASK SECTION-->
+    <div class="mytask">
+        <h2>My Task</h2> <span>show completed</span> <input type="checkbox"> 
+        <div class="checks">
+            <input type="checkbox"> <span class="span1">prepare</span>
+        </div>
+    </div>
+   </div>
+   <script src="index.js"></script>
+</body>
+</html>
